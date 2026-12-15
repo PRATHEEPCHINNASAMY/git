@@ -1,1 +1,1 @@
-console.log("Welcome to Git Course")
+console.log("Welcome to Play list")
